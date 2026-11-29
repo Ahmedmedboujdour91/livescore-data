@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tv_bg"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- En-tête du match -->
+    <RelativeLayout
+        android:id="@+id/rlDetailHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/selector_tv_card"
+        android:padding="20dp">
+
+        <!-- Bouton retour -->
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentStart="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/selector_tv_chip"
+            android:contentDescription="@string/app_name"
+            android:focusable="true"
+            android:src="@android:drawable/ic_menu_revert" />
+
+        <!-- Info compétition au centre haut -->
+        <LinearLayout
+            android:id="@+id/llLeagueHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/ivDetailLeagueLogo"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="@string/cd_logo"
+                android:scaleType="fitCenter" />
+
+            <TextView
+                android:id="@+id/tvDetailLeagueName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:textColor="@color/tv_text_secondary"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <!-- Affichage Équipes et Score au centre -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/llLeagueHeader"
+            android:layout_marginTop="16dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <!-- Équipe Domicile -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivHomeDetail"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:contentDescription="@string/cd_logo"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:id="@+id/tvHomeDetailName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:textColor="@color/tv_text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Score central & Statut -->
+            <LinearLayout
+                android:layout_width="140dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvDetailScore"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0 - 0"
+                    android:textColor="@color/tv_accent"
+                    android:textSize="32sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvDetailStatus"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:background="@drawable/selector_tv_chip"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="4dp"
+                    android:text="TERMINÉ"
+                    android:textColor="@color/tv_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Équipe Visiteuse -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:orientation="vertical">
+
+                <ImageView
+                    android:id="@+id/ivAwayDetail"
+                    android:layout_width="60dp"
+                    android:layout_height="60dp"
+                    android:contentDescription="@string/cd_logo"
+                    android:scaleType="fitCenter" />
+
+                <TextView
+                    android:id="@+id/tvAwayDetailName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:textColor="@color/tv_text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Bouton Favori Star à droite -->
+        <ImageButton
+            android:id="@+id/btnFavMatch"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/selector_tv_chip"
+            android:contentDescription="@string/app_name"
+            android:focusable="true"
+            android:src="@android:drawable/btn_star_big_off" />
+    </RelativeLayout>
+
+    <!-- Navigation par sous-onglets (Infos, Événements, Statistiques, Lineups) -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/detailTabs"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginVertical="16dp"
+        android:background="@android:color/transparent"
+        app:tabBackground="@drawable/selector_tv_tab"
+        app:tabGravity="fill"
+        app:tabIndicatorHeight="0dp"
+        app:tabMode="fixed"
+        app:tabSelectedTextColor="@color/tv_text_primary"
+        app:tabTextColor="@color/tv_text_secondary" />
+
+    <!-- Zone de contenu des détails -->
+    <FrameLayout
+        android:id="@+id/flDetailContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@drawable/selector_tv_card"
+        android:padding="16dp">
+
+        <!-- RecyclerView pour événements ou infos -->
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvDetailContent"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:focusable="true" />
+
+        <TextView
+            android:id="@+id/tvDetailEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="32dp"
+            android:text="Données indisponibles pour ce match."
+            android:textColor="@color/tv_text_secondary"
+            android:textSize="16sp"
+            android:visibility="gone" />
+    </FrameLayout>
+</LinearLayout>

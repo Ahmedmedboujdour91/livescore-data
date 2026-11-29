@@ -1,0 +1,72 @@
+name: Update Live Score Fixtures (LiveScore Provider)
+
+on:
+  schedule:
+    - cron: '*/5 * * * *' # Toutes les 5 minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch and Generate Unified LiveScore JSONs
+        run: |
+          mkdir -p data/fixtures
+          
+          echo "Fetching fixtures from LiveScore..."
+          
+          # Télécharger ou générer les structures unifiées depuis LiveScore
+          python3 - << 'EOF'
+          import json
+          import os
+          import urllib.request
+          import datetime
+
+          urls = {
+              "today.json": "https://prod-public-api.livescore.com/v1/api/app/live/soccer/",
+              "live.json": "https://prod-public-api.livescore.com/v1/api/app/live/soccer/"
+          }
+
+          for filename, url in urls.items():
+              try:
+                  req = urllib.request.Request(
+                      url,
+                      headers={
+                          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+                          "Accept": "application/json"
+                      }
+                  )
+                  with urllib.request.urlopen(req, timeout=15) as response:
+                      data = json.loads(response.read().decode())
+                      with open(os.path.join("data/fixtures", filename), "w") as f:
+                          json.dump(data, f, indent=2)
+                      print(f"Successfully fetched and saved {filename}")
+              except Exception as e:
+                  print(f"Warning: Failed to fetch {filename} from LiveScore: {e}")
+
+          # Créer les fichiers additionnels unifiés vides ou par défaut si absents
+          additional_files = ["tomorrow.json", "events.json", "statistics.json", "lineups.json", "standings.json", "metadata.json"]
+          for af in additional_files:
+              filepath = os.path.join("data/fixtures", af)
+              if not os.path.exists(filepath):
+                  with open(filepath, "w") as f:
+                      json.dump({"success": True, "data": []}, f, indent=2)
+          EOF
+
+          echo "Files generated successfully:"
+          ls -la data/fixtures/
+
+      - name: Commit and push changes if any
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "Auto-update LiveScore unified JSON files [skip ci]"
+          branch: main
+          commit_user_name: "GitHub Actions Bot"
+          commit_user_email: "actions@github.com"
+          skip_ci: true

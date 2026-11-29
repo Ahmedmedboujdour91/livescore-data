@@ -1,0 +1,5 @@
+# Copiez ces lignes dans local.properties (fichier NON versionné, créé par Android Studio).
+# sdk.dir=... est ajouté automatiquement par Android Studio.
+API_FOOTBALL_KEY=COLLEZ_VOTRE_CLE_ICI
+# Optionnel : URL d'un proxy qui détient la clé (dans ce cas laissez la clé vide)
+# API_FOOTBALL_BASE_URL=https://v3.football.api-sports.io/

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Live Score</string>
+
+    <string name="tab_live">Live</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_tomorrow">Tomorrow</string>
+    <string name="tab_results">Results</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_statistics">Statistics</string>
+    <string name="tab_standings">Standings</string>
+    <string name="tab_top_scorers">Top Scorers</string>
+
+    <string name="empty_live">No live matches at the moment.\nPull down to refresh.</string>
+    <string name="empty_today">No matches today in tracked competitions.</string>
+    <string name="empty_tomorrow">No matches tomorrow in tracked competitions.</string>
+    <string name="empty_results">No cached results yet.\nPull down to refresh.</string>
+    <string name="empty_favorites">No matches or teams in your favorites.\nClick the star ⭐ to add a favorite.</string>
+    <string name="empty_statistics">Select one of the competitions above to view its statistics.</string>
+    <string name="empty_standings">Select a competition to view its standings.</string>
+    <string name="empty_top_scorers">Top scorers data unavailable.</string>
+
+    <string name="status_upcoming">Upcoming</string>
+    <string name="status_tbd">TBD</string>
+    <string name="status_live">Live</string>
+    <string name="status_halftime">Half-time</string>
+    <string name="status_break">Break</string>
+    <string name="status_penalties">Penalties</string>
+    <string name="status_extra_time">Extra Time</string>
+    <string name="status_suspended">Suspended</string>
+    <string name="status_interrupted">Interrupted</string>
+    <string name="status_finished">Finished</string>
+    <string name="status_finished_aet">After AET</string>
+    <string name="status_finished_pen">Pens %1$d-%2$d</string>
+    <string name="status_finished_pen_nodetail">After penalties</string>
+    <string name="status_postponed">Postponed</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_abandoned">Abandoned</string>
+    <string name="status_awarded">Awarded</string>
+    <string name="status_walkover">Walkover</string>
+    <string name="status_unknown">Unknown status</string>
+    <string name="half_time_score">HT %1$d-%2$d</string>
+
+    <string name="error_no_network">Offline — displaying cached data.</string>
+    <string name="error_timeout">Server not responding. Retrying later.</string>
+    <string name="error_http">Server error (HTTP %1$d).</string>
+    <string name="error_invalid_key">API key missing, invalid or expired. Check local.properties.</string>
+    <string name="error_rate_limit">Rate limit reached. Cached data remains displayed.</string>
+    <string name="error_plan">Your API plan does not allow this request.</string>
+    <string name="error_invalid_json">Unreadable server response.</string>
+    <string name="error_api">The API returned an error.</string>
+    <string name="error_quota_reserved">Daily request quota almost exhausted — update suspended.</string>
+    <string name="cd_logo">Logo</string>
+</resources>

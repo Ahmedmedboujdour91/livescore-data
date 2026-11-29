@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ls_primary">#38BDF8</color>
+    <color name="ls_on_primary">#0F172A</color>
+    <color name="ls_live">#EF4444</color>
+    <color name="ls_header_bg">#1E293B</color>
+    <color name="ls_divider">#334155</color>
+    <color name="ls_placeholder">#64748B</color>
+
+    <!-- Couleurs dédiées Android TV / Fire TV -->
+    <color name="tv_bg">#090D16</color>
+    <color name="tv_card_bg">#131C2E</color>
+    <color name="tv_card_focus">#1E2E4A</color>
+    <color name="tv_card_stroke">#1E293B</color>
+    <color name="tv_focus_stroke">#38BDF8</color>
+    <color name="tv_chip_bg">#162032</color>
+    <color name="tv_chip_selected_bg">#0284C7</color>
+    <color name="tv_text_primary">#F8FAFC</color>
+    <color name="tv_text_secondary">#94A3B8</color>
+    <color name="tv_text_muted">#64748B</color>
+    <color name="tv_accent">#38BDF8</color>
+</resources>
