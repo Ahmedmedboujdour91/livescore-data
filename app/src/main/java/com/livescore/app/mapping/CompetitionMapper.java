@@ -6,6 +6,7 @@ import java.util.Locale;
 
 /**
  * Mappeur centralisé et strict des compétitions SportAPI.ai vers les IDs officiels de l'application.
+ * Limité strictement aux 7 compétitions autorisées.
  */
 public final class CompetitionMapper {
 
@@ -99,16 +100,6 @@ public final class CompetitionMapper {
                     return new ResolvedLeague(AppConfig.LIGUE_1_ID, "Ligue 1", "France", "https://media.api-sports.io/football/leagues/61.png");
                 }
             }
-        }
-
-        // 8. Major League Soccer (MLS)
-        if (lowerName.contains("mls") || lowerName.contains("major league soccer")) {
-            return new ResolvedLeague(AppConfig.MLS_ID, "Major League Soccer", "USA", "https://media.api-sports.io/football/leagues/253.png");
-        }
-
-        // 9. World Cup
-        if (lowerName.contains("world cup") && !lowerName.contains("qualification")) {
-            return new ResolvedLeague(AppConfig.WORLD_CUP_ID, "FIFA World Cup", "World", "https://media.api-sports.io/football/leagues/1.png");
         }
 
         // Fallback for tracked raw IDs if any

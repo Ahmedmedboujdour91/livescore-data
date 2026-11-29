@@ -23,7 +23,7 @@ public final class AppConfig {
     }
 
     /**
-     * Les 9 compétitions autorisées (identifiants API-Football v3) :
+     * Les 7 compétitions autorisées (identifiants API-Football v3) :
      * 1. UEFA Champions League : 2
      * 2. UEFA Europa League : 3
      * 3. Premier League : 39
@@ -31,8 +31,6 @@ public final class AppConfig {
      * 5. Bundesliga : 78
      * 6. Serie A : 135
      * 7. Ligue 1 : 61
-     * 8. Major League Soccer (MLS) : 253
-     * 9. FIFA World Cup : 1
      */
     public static final int CHAMPIONS_LEAGUE_ID = 2;
     public static final int EUROPA_LEAGUE_ID = 3;
@@ -41,8 +39,6 @@ public final class AppConfig {
     public static final int BUNDESLIGA_ID = 78;
     public static final int SERIE_A_ID = 135;
     public static final int LIGUE_1_ID = 61;
-    public static final int MLS_ID = 253;
-    public static final int WORLD_CUP_ID = 1;
 
     public static final int[] TRACKED_LEAGUE_IDS = {
             CHAMPIONS_LEAGUE_ID,
@@ -51,9 +47,7 @@ public final class AppConfig {
             LALIGA_ID,
             BUNDESLIGA_ID,
             SERIE_A_ID,
-            LIGUE_1_ID,
-            MLS_ID,
-            WORLD_CUP_ID
+            LIGUE_1_ID
     };
 
     public static final List<CompetitionInfo> ALLOWED_COMPETITIONS;
@@ -66,8 +60,6 @@ public final class AppConfig {
         list.add(new CompetitionInfo(BUNDESLIGA_ID, "Bundesliga", "https://media.api-sports.io/football/leagues/78.png"));
         list.add(new CompetitionInfo(SERIE_A_ID, "Serie A", "https://media.api-sports.io/football/leagues/135.png"));
         list.add(new CompetitionInfo(LIGUE_1_ID, "Ligue 1", "https://media.api-sports.io/football/leagues/61.png"));
-        list.add(new CompetitionInfo(MLS_ID, "MLS", "https://media.api-sports.io/football/leagues/253.png"));
-        list.add(new CompetitionInfo(WORLD_CUP_ID, "World Cup", "https://media.api-sports.io/football/leagues/1.png"));
         ALLOWED_COMPETITIONS = Collections.unmodifiableList(list);
     }
 
