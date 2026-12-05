@@ -1,9 +1,74 @@
 {
   "success": true,
-  "date": "",
-  "source": "firecrawl",
-  "extracted_at": "",
+  "date": "2026-12-05",
+  "source": "livescore.com",
+  "extracted_at": "2026-12-05T15:07:28.137Z",
   "complete": false,
-  "match_count": 0,
-  "data": []
+  "note": "Homepage matches. Confirm source date and completeness before production.",
+  "match_count": 7,
+  "data": [
+    {
+      "league": "Premier League",
+      "home_team": "Chelsea",
+      "away_team": "Liverpool",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "07:30"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Hull City",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "10:00"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "Aston Villa",
+      "away_team": "Crystal Palace",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "10:00"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "Leeds United",
+      "away_team": "Ipswich Town",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "10:00"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "Manchester United",
+      "away_team": "Coventry City",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "10:00"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "Nottingham Forest",
+      "away_team": "Brighton",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "12:30"
+    },
+    {
+      "league": "Premier League",
+      "home_team": "Brentford",
+      "away_team": "Manchester City",
+      "home_score": null,
+      "away_score": null,
+      "status": null,
+      "match_time": "15:00"
+    }
+  ]
 }
