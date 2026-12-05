@@ -1,0 +1,10 @@
+{
+  "success": true,
+  "date": "2026-12-05",
+  "source": "livescore.com",
+  "extracted_at": "2026-12-05T13:14:40.963Z",
+  "complete": false,
+  "note": "Only explicitly identified live matches. Extraction completeness not verified.",
+  "match_count": 0,
+  "data": []
+}
