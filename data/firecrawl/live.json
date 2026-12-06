@@ -2,9 +2,30 @@
   "success": true,
   "date": "2026-12-06",
   "source": "livescore.com",
-  "extracted_at": "2026-12-06T13:33:18.254Z",
+  "extracted_at": "2026-12-06T14:39:54.706Z",
   "complete": false,
-  "note": "Only explicitly identified live matches. Extraction completeness not verified.",
-  "match_count": 0,
-  "data": []
+  "note": "Matchs en cours.",
+  "match_count": 2,
+  "data": [
+    {
+      "league": "Premier League England",
+      "date": "2023-12-06",
+      "home_team": "Everton",
+      "away_team": "Fulham",
+      "home_score": 1,
+      "away_score": 1,
+      "status": "40'",
+      "time": "09:00"
+    },
+    {
+      "league": "Premier League England",
+      "date": "2023-12-06",
+      "home_team": "Newcastle United",
+      "away_team": "Sunderland",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "40'",
+      "time": "09:00"
+    }
+  ]
 }
