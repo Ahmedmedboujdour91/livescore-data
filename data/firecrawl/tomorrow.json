@@ -1,10 +1,11 @@
 {
   "success": true,
   "date": "2026-12-07",
+  "timezone": "America/New_York",
   "source": "livescore.com",
-  "extracted_at": "2026-12-06T14:39:54.706Z",
+  "extracted_at": "2026-12-06T15:52:21.390Z",
   "complete": false,
-  "note": "Matchs de demain par ligue.",
+  "note": "Matchs de demain par ligue (heure de New York).",
   "match_count": 0,
   "data": []
 }
