@@ -2,73 +2,9 @@
   "success": true,
   "date": "2026-12-06",
   "source": "livescore.com",
-  "extracted_at": "2026-12-06T13:33:18.254Z",
+  "extracted_at": "2026-12-06T14:39:54.706Z",
   "complete": false,
-  "note": "Homepage matches. Confirm source date and completeness before production.",
-  "match_count": 7,
-  "data": [
-    {
-      "away_score": null,
-      "away_team": "Fulham",
-      "home_score": null,
-      "home_team": "Everton",
-      "league": "Premier League England",
-      "status": "scheduled",
-      "time": "09:00"
-    },
-    {
-      "away_score": null,
-      "away_team": "Sunderland",
-      "home_score": null,
-      "home_team": "Newcastle",
-      "league": "Premier League England",
-      "status": "scheduled",
-      "time": "09:00"
-    },
-    {
-      "away_score": null,
-      "away_team": "Arsenal",
-      "home_score": null,
-      "home_team": "Tottenham",
-      "league": "Premier League England",
-      "status": "scheduled",
-      "time": "11:30"
-    },
-    {
-      "away_score": 0,
-      "away_team": "Elche",
-      "home_score": 1,
-      "home_team": "Osasuna",
-      "league": "LaLiga Spain",
-      "status": "32'",
-      "time": "32'"
-    },
-    {
-      "away_score": null,
-      "away_team": "Real Madrid",
-      "home_score": null,
-      "home_team": "Athletic Club",
-      "league": "LaLiga Spain",
-      "status": "scheduled",
-      "time": "10:15"
-    },
-    {
-      "away_score": null,
-      "away_team": "Valencia",
-      "home_score": null,
-      "home_team": "Getafe",
-      "league": "LaLiga Spain",
-      "status": "scheduled",
-      "time": "12:30"
-    },
-    {
-      "away_score": null,
-      "away_team": "Real Betis",
-      "home_score": null,
-      "home_team": "Atletico Madrid",
-      "league": "LaLiga Spain",
-      "status": "scheduled",
-      "time": "15:00"
-    }
-  ]
+  "note": "Matchs du jour par ligue.",
+  "match_count": 0,
+  "data": []
 }
