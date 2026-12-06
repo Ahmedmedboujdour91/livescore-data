@@ -2,9 +2,9 @@
   "success": true,
   "date": "2026-12-06",
   "timezone": "America/New_York",
-  "source": "livescore.com",
-  "extracted_at": "2026-12-06T16:06:29.953Z",
-  "complete": false,
+  "source": "api-football.com",
+  "extracted_at": "2026-12-06T22:27:46.242Z",
+  "complete": true,
   "note": "Matchs en cours (heure de New York).",
   "match_count": 0,
   "data": []
