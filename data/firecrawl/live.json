@@ -1,11 +1,27 @@
 {
   "success": true,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-06T22:27:46.242Z",
+  "extracted_at": "2026-12-07T18:29:43.612Z",
   "complete": true,
   "note": "Matchs en cours (heure de New York).",
-  "match_count": 0,
-  "data": []
+  "match_count": 1,
+  "data": [
+    {
+      "id": 1550226,
+      "league_id": 135,
+      "league": "Serie A Italy",
+      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
+      "date": "2026-12-07",
+      "home_team": "Venezia",
+      "away_team": "Sassuolo",
+      "home_logo": "https://media.api-sports.io/football/teams/517.png",
+      "away_logo": "https://media.api-sports.io/football/teams/488.png",
+      "home_score": 0,
+      "away_score": 1,
+      "status": "HT",
+      "time": "HT"
+    }
+  ]
 }
