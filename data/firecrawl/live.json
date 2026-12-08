@@ -1,27 +1,42 @@
 {
   "success": true,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-07T18:29:43.612Z",
+  "extracted_at": "2026-12-08T19:35:17.181Z",
   "complete": true,
   "note": "Matchs en cours (heure de New York).",
-  "match_count": 1,
+  "match_count": 2,
   "data": [
     {
-      "id": 1550226,
-      "league_id": 135,
-      "league": "Serie A Italy",
-      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
-      "date": "2026-12-07",
-      "home_team": "Venezia",
-      "away_team": "Sassuolo",
-      "home_logo": "https://media.api-sports.io/football/teams/517.png",
-      "away_logo": "https://media.api-sports.io/football/teams/488.png",
-      "home_score": 0,
-      "away_score": 1,
-      "status": "HT",
-      "time": "HT"
+      "id": 1635744,
+      "league_id": 2,
+      "league": "UEFA Champions League World",
+      "league_logo": "https://media.api-sports.io/football/leagues/2.png",
+      "date": "2026-12-08",
+      "home_team": "Viking",
+      "away_team": "Feyenoord",
+      "home_logo": "https://media.api-sports.io/football/teams/759.png",
+      "away_logo": "https://media.api-sports.io/football/teams/209.png",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "90'",
+      "time": "90'"
+    },
+    {
+      "id": 1635749,
+      "league_id": 2,
+      "league": "UEFA Champions League World",
+      "league_logo": "https://media.api-sports.io/football/leagues/2.png",
+      "date": "2026-12-08",
+      "home_team": "Villarreal",
+      "away_team": "Sabah FA",
+      "home_logo": "https://media.api-sports.io/football/teams/533.png",
+      "away_logo": "https://media.api-sports.io/football/teams/13976.png",
+      "home_score": 3,
+      "away_score": 2,
+      "status": "90'",
+      "time": "90'"
     }
   ]
 }
