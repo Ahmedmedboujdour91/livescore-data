@@ -6,7 +6,7 @@
       "title": "TimStreams | Watch Live Sports Free",
       "viewport": "width=device-width, initial-scale=1.0",
       "favicon": "https://tim-streams.com/favicon.ico",
-      "scrapeId": "01a26a6a-afd4-73dd-967e-79dec7c07dd3",
+      "scrapeId": "01a26a73-d7b9-755e-859a-d6a87da42f0b",
       "sourceURL": "https://tim-streams.com/",
       "url": "https://tim-streams.com/",
       "statusCode": 200,
@@ -22,33 +22,33 @@
         {
           "title": "Prime Show MMA 19",
           "type": "REPLAY",
-          "category": "FREE",
+          "category": "Sports",
           "url": "https://tim-streams.com/replay/prime-show-mma-19",
-          "status": "Available",
+          "status": "FREE",
           "image": "https://tim-streams.com/images/replay/PRIME_19_BACKGROUND_POZIOM_.png"
         },
         {
           "title": "ABC",
           "type": "LIVE TV",
-          "category": "FREE",
+          "category": "Entertainment",
           "url": "https://tim-streams.com/channel/abc",
-          "status": "Available",
+          "status": "FREE",
           "image": "https://cdn.abcotvs.com/dip/images/11479454_011822-cc-abc-generic-thumb-img.jpg"
         },
         {
           "title": "ACC Network",
           "type": "LIVE TV",
-          "category": "FREE",
+          "category": "Sports",
           "url": "https://tim-streams.com/channel/acc-network",
-          "status": "Available",
+          "status": "FREE",
           "image": "https://theacc.com/images/2018/11/30/ACCN_Launch.png"
         },
         {
           "title": "AE",
           "type": "LIVE TV",
-          "category": "FREE",
+          "category": "Entertainment",
           "url": "https://tim-streams.com/channel/ae-network",
-          "status": "Available",
+          "status": "FREE",
           "image": "https://deadline.com/wp-content/uploads/2016/12/ae-network-logo.jpg?w=630&h=383&crop=1"
         }
       ]
