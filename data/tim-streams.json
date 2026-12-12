@@ -1,1 +1,992 @@
-[]
+[
+  {
+    "match_id": "pdc-2026-27-world-championships-day-2",
+    "competition": "PDC - 2026/27 World Championships: Day 2",
+    "home_team": "PDC - 2026/27 World Championships: Day 2",
+    "away_team": "Team B",
+    "time": "2026-12-12T07:30",
+    "genre": 12,
+    "available": true,
+    "streams": [
+      {
+        "name": "Sky Sports Darts",
+        "url": "https://prodigyliquise.ddns.net/f596f98r-5241",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "alaves-v-levante-401882771",
+    "competition": "Alavés @ Levante",
+    "home_team": "Alavés",
+    "away_team": "Levante",
+    "time": "2026-12-12T08:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN Deportes",
+        "url": "https://prodigyliquise.ddns.net/6trsant7-5890",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "radomiak-radom-v-wieczysta-krakow-ekstraklasa-2490350",
+    "competition": "Radomiak Radom @ Wieczysta Kraków",
+    "home_team": "Radomiak Radom",
+    "away_team": "Wieczysta Kraków",
+    "time": "2026-12-12T08:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "CANAL+ Sport 3 PL",
+        "url": "https://prodigyliquise.ddns.net/f9q2whgc-6817",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "venezia-v-cagliari-401874820",
+    "competition": "Venezia @ Cagliari",
+    "home_team": "Venezia",
+    "away_team": "Cagliari",
+    "time": "2026-12-12T09:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/m02i8tcj-9114",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "performance-racing-industry-conference",
+    "competition": "FloRacing Live From PRI",
+    "home_team": "FloRacing Live From PRI",
+    "away_team": "Team B",
+    "time": "2026-12-12T09:00",
+    "genre": 2,
+    "available": true,
+    "streams": [
+      {
+        "name": "Floracing",
+        "url": "https://prodigyliquise.ddns.net/xlxpars9-2484",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "fc-augsburg-v-borussia-dortmund-401884709",
+    "competition": "FC Augsburg @ Borussia Dortmund",
+    "home_team": "FC Augsburg",
+    "away_team": "Borussia Dortmund",
+    "time": "2026-12-12T09:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN Canada",
+        "url": "https://prodigyliquise.ddns.net/knn60vul-4950",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "rb-leipzig-v-fc-cologne-401884703",
+    "competition": "RB Leipzig @ FC Cologne",
+    "home_team": "RB Leipzig",
+    "away_team": "FC Cologne",
+    "time": "2026-12-12T09:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN Canada",
+        "url": "https://prodigyliquise.ddns.net/4mwqja6f-8385",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "sv-elversberg-v-sc-paderborn-07-401884701",
+    "competition": "SV Elversberg @ SC Paderborn 07",
+    "home_team": "SV Elversberg",
+    "away_team": "SC Paderborn 07",
+    "time": "2026-12-12T09:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN Canada",
+        "url": "https://prodigyliquise.ddns.net/h5yewfis-119",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "1-fc-union-berlin-v-vfb-stuttgart-401884708",
+    "competition": "1. FC Union Berlin @ VfB Stuttgart",
+    "home_team": "1. FC Union Berlin",
+    "away_team": "VfB Stuttgart",
+    "time": "2026-12-12T09:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN Canada",
+        "url": "https://prodigyliquise.ddns.net/2pf06hi9-808",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "leeds-united-v-liverpool-401878743",
+    "competition": "Leeds United @ Liverpool",
+    "home_team": "Leeds United",
+    "away_team": "Liverpool",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Fubo Sports",
+        "url": "https://prodigyliquise.ddns.net/vr7cak5z-1337",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "brentford-v-fulham-401879206",
+    "competition": "Brentford @ Fulham",
+    "home_team": "Brentford",
+    "away_team": "Fulham",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Peacock",
+        "url": "https://prodigyliquise.ddns.net/t9jmuo3h-310",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "newcastle-united-v-ipswich-town-401878744",
+    "competition": "Newcastle United @ Ipswich Town",
+    "home_team": "Newcastle United",
+    "away_team": "Ipswich Town",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Peacock",
+        "url": "https://prodigyliquise.ddns.net/cue0ova5-1819",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "derby-county-v-blackburn-rovers-401880100",
+    "competition": "Derby County @ Blackburn Rovers",
+    "home_team": "Derby County",
+    "away_team": "Blackburn Rovers",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Viaplay",
+        "url": "https://prodigyliquise.ddns.net/tvxwxhaw-4155",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "dmitry-bivol-vs-callum-smith",
+    "competition": "Dmitry Bivol vs. Callum Smith",
+    "home_team": "Dmitry Bivol vs. Callum Smith",
+    "away_team": "Team B",
+    "time": "2026-12-12T11:10",
+    "genre": 3,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN",
+        "url": "https://prodigyliquise.ddns.net/cx9zk89h-9899",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "southampton-v-cardiff-city-401880098",
+    "competition": "Southampton @ Cardiff City",
+    "home_team": "Southampton",
+    "away_team": "Cardiff City",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Viaplay",
+        "url": "https://prodigyliquise.ddns.net/zjs7n1bc-704",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "swansea-city-v-charlton-athletic-401880097",
+    "competition": "Swansea City @ Charlton Athletic",
+    "home_team": "Swansea City",
+    "away_team": "Charlton Athletic",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Viaplay",
+        "url": "https://prodigyliquise.ddns.net/d3tkbyjg-1874",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "birmingham-city-v-portsmouth-401880095",
+    "competition": "Birmingham City @ Portsmouth",
+    "home_team": "Birmingham City",
+    "away_team": "Portsmouth",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Viaplay",
+        "url": "https://prodigyliquise.ddns.net/xguosmr9-6337",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "burnley-v-sheffield-united-401880092",
+    "competition": "Burnley @ Sheffield United",
+    "home_team": "Burnley",
+    "away_team": "Sheffield United",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/j912wk1z-5300",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "bristol-city-v-west-ham-united-401880090",
+    "competition": "Bristol City @ West Ham United",
+    "home_team": "Bristol City",
+    "away_team": "West Ham United",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/n9ian46p-8438",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "millwall-v-wolverhampton-wanderers-401880089",
+    "competition": "Millwall @ Wolverhampton Wanderers",
+    "home_team": "Millwall",
+    "away_team": "Wolverhampton Wanderers",
+    "time": "2026-12-12T10:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/lge9li2s-6993",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "rayo-vallecano-v-villarreal-401882767",
+    "competition": "Rayo Vallecano @ Villarreal",
+    "home_team": "Rayo Vallecano",
+    "away_team": "Villarreal",
+    "time": "2026-12-12T10:15",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/gzli8l9t-5400",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "paris-fc-v-paris-saint-germain-401876370",
+    "competition": "Paris FC @ Paris Saint-Germain",
+    "home_team": "Paris FC",
+    "away_team": "Paris Saint-Germain",
+    "time": "2026-12-12T11:15",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "beIN Sports Connect 3 (USA)",
+        "url": "https://prodigyliquise.ddns.net/2e3uhhu1-8156",
+        "vip": false
+      },
+      {
+        "name": "beIN Sports (USA)",
+        "url": "https://prodigyliquise.ddns.net/9shjacii-9018",
+        "vip": false
+      },
+      {
+        "name": "DAZN France",
+        "url": "https://prodigyliquise.ddns.net/szxntbhc-2914",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "widzew-lodz-v-motor-lublin-ekstraklasa-2490349",
+    "competition": "Widzew Łódź @ Motor Lublin",
+    "home_team": "Widzew Łódź",
+    "away_team": "Motor Lublin",
+    "time": "2026-12-12T11:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "CANAL+ Sport 3 PL",
+        "url": "https://prodigyliquise.ddns.net/f9q2whgc-8019",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "sassuolo-v-lecce-401874982",
+    "competition": "Sassuolo @ Lecce",
+    "home_team": "Sassuolo",
+    "away_team": "Lecce",
+    "time": "2026-12-12T12:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/vrb5pjlb-4991",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "chelsea-v-manchester-city-401878742",
+    "competition": "Chelsea @ Manchester City",
+    "home_team": "Chelsea",
+    "away_team": "Manchester City",
+    "time": "2026-12-12T12:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Stan Sport",
+        "url": "https://prodigyliquise.ddns.net/0v03on1m-7456",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "barcelona-v-malaga-401882770",
+    "competition": "Barcelona @ Málaga",
+    "home_team": "Barcelona",
+    "away_team": "Málaga",
+    "time": "2026-12-12T12:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/3z2vrrgx-6277",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "eintracht-frankfurt-v-borussia-monchengladbach-401884705",
+    "competition": "Eintracht Frankfurt @ Borussia Mönchengladbach",
+    "home_team": "Eintracht Frankfurt",
+    "away_team": "Borussia Mönchengladbach",
+    "time": "2026-12-12T12:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN Canada",
+        "url": "https://prodigyliquise.ddns.net/mhwly9s8-9060",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "new-jersey-devils-v-boston-bruins-401892909",
+    "competition": "New Jersey Devils @ Boston Bruins",
+    "home_team": "New Jersey Devils",
+    "away_team": "Boston Bruins",
+    "time": "2026-12-12T13:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "NHL Net",
+        "url": "https://prodigyliquise.ddns.net/kelcwql2-7703",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "montreal-canadiens-v-columbus-blue-jackets-401892910",
+    "competition": "Montreal Canadiens @ Columbus Blue Jackets",
+    "home_team": "Montreal Canadiens",
+    "away_team": "Columbus Blue Jackets",
+    "time": "2026-12-12T13:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/3oq9z2a4-6594",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "gornik-zabrze-v-slask-wroclaw-ekstraklasa-2490342",
+    "competition": "Górnik Zabrze @ Śląsk Wrocław",
+    "home_team": "Górnik Zabrze",
+    "away_team": "Śląsk Wrocław",
+    "time": "2026-12-12T14:15",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "CANAL+ Sport 3 PL",
+        "url": "https://prodigyliquise.ddns.net/f9q2whgc-3494",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "strasbourg-v-angers-401876376",
+    "competition": "Strasbourg @ Angers",
+    "home_team": "Strasbourg",
+    "away_team": "Angers",
+    "time": "2026-12-12T14:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "beIN Sports Connect 4 (USA)",
+        "url": "https://prodigyliquise.ddns.net/s0sxc65g-3281",
+        "vip": false
+      },
+      {
+        "name": "beIN Sports Xtra (USA)",
+        "url": "https://prodigyliquise.ddns.net/21pherh9-6081",
+        "vip": false
+      },
+      {
+        "name": "DAZN France",
+        "url": "https://prodigyliquise.ddns.net/r2y7bz56-1825",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "troyes-v-brest-401876374",
+    "competition": "Troyes @ Brest",
+    "home_team": "Troyes",
+    "away_team": "Brest",
+    "time": "2026-12-12T14:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "DAZN France",
+        "url": "https://prodigyliquise.ddns.net/v3d4rtlo-2664",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "le-mans-v-le-havre-ac-401876373",
+    "competition": "Le Mans @ Le Havre AC",
+    "home_team": "Le Mans",
+    "away_team": "Le Havre AC",
+    "time": "2026-12-12T14:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "beIN Sports Connect 5 (USA)",
+        "url": "https://prodigyliquise.ddns.net/8a9rv4ba-4706",
+        "vip": false
+      },
+      {
+        "name": "DAZN France",
+        "url": "https://prodigyliquise.ddns.net/mo6t89ae-6596",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "lens-v-nice-401876371",
+    "competition": "Lens @ Nice",
+    "home_team": "Lens",
+    "away_team": "Nice",
+    "time": "2026-12-12T14:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "beIN Sports (USA)",
+        "url": "https://prodigyliquise.ddns.net/9shjacii-232",
+        "vip": false
+      },
+      {
+        "name": "DAZN France",
+        "url": "https://prodigyliquise.ddns.net/if4pkjnf-3351",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "bologna-v-como-401874821",
+    "competition": "Bologna @ Como",
+    "home_team": "Bologna",
+    "away_team": "Como",
+    "time": "2026-12-12T14:45",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/5j64fx9e-5592",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "racing-santander-v-real-betis-401882775",
+    "competition": "Racing Santander @ Real Betis",
+    "home_team": "Racing Santander",
+    "away_team": "Real Betis",
+    "time": "2026-12-12T15:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/lkamtdiq-6356",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "navy-midshipmen-v-army-black-knights-401862844",
+    "competition": "Navy Midshipmen @ Army Black Knights",
+    "home_team": "Navy Midshipmen",
+    "away_team": "Army Black Knights",
+    "time": "2026-12-12T15:00",
+    "genre": 8,
+    "available": true,
+    "streams": [
+      {
+        "name": "CBS",
+        "url": "https://prodigyliquise.ddns.net/ngmu9mth-7240",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "pittsburgh-penguins-v-tampa-bay-lightning-401892911",
+    "competition": "Pittsburgh Penguins @ Tampa Bay Lightning",
+    "home_team": "Pittsburgh Penguins",
+    "away_team": "Tampa Bay Lightning",
+    "time": "2026-12-12T15:30",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/w5ljks1v-2093",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "winnipeg-jets-v-minnesota-wild-401892912",
+    "competition": "Winnipeg Jets @ Minnesota Wild",
+    "home_team": "Winnipeg Jets",
+    "away_team": "Minnesota Wild",
+    "time": "2026-12-12T15:30",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/sikvxrs9-8350",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "milwaukee-bucks-v-memphis-grizzlies-401910090",
+    "competition": "Milwaukee Bucks @ Memphis Grizzlies",
+    "home_team": "Milwaukee Bucks",
+    "away_team": "Memphis Grizzlies",
+    "time": "2026-12-12T17:00",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/29to7hy2-1253",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "river-plate-v-rosario-central-401938808",
+    "competition": "River Plate @ Rosario Central",
+    "home_team": "River Plate",
+    "away_team": "Rosario Central",
+    "time": "2026-12-12T17:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "Fanatiz",
+        "url": "https://prodigyliquise.ddns.net/1r3tv7pe-1903",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "ufc-335-oliveira-vs-lopes-ufc-600061401",
+    "competition": "UFC 335: Oliveira vs. Lopes",
+    "home_team": "UFC 335: Oliveira vs. Lopes",
+    "away_team": "Team B",
+    "time": "2026-12-12T17:00",
+    "genre": 3,
+    "available": true,
+    "streams": [
+      {
+        "name": "Paramount+",
+        "url": "https://prodigyliquise.ddns.net/blu9ecyk-1618",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "charlotte-fc-v-new-england-revolution-401938766",
+    "competition": "Charlotte FC @ New England Revolution",
+    "home_team": "Charlotte FC",
+    "away_team": "New England Revolution",
+    "time": "2026-12-12T18:30",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "MLS Season Pass",
+        "url": "https://prodigyliquise.ddns.net/xt96b2d1-6564",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "charlotte-hornets-v-washington-wizards-401910091",
+    "competition": "Charlotte Hornets @ Washington Wizards",
+    "home_team": "Charlotte Hornets",
+    "away_team": "Washington Wizards",
+    "time": "2026-12-12T19:00",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/sfh5et0f-7191",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "anaheim-ducks-v-buffalo-sabres-401892913",
+    "competition": "Anaheim Ducks @ Buffalo Sabres",
+    "home_team": "Anaheim Ducks",
+    "away_team": "Buffalo Sabres",
+    "time": "2026-12-12T19:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/j6k54xo9-1805",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "vegas-golden-knights-v-toronto-maple-leafs-401892914",
+    "competition": "Vegas Golden Knights @ Toronto Maple Leafs",
+    "home_team": "Vegas Golden Knights",
+    "away_team": "Toronto Maple Leafs",
+    "time": "2026-12-12T19:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/i75kuwhf-969",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "edmonton-oilers-v-ottawa-senators-401892915",
+    "competition": "Edmonton Oilers @ Ottawa Senators",
+    "home_team": "Edmonton Oilers",
+    "away_team": "Ottawa Senators",
+    "time": "2026-12-12T19:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "NHL Net",
+        "url": "https://prodigyliquise.ddns.net/kelcwql2-5921",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "florida-panthers-v-detroit-red-wings-401892916",
+    "competition": "Florida Panthers @ Detroit Red Wings",
+    "home_team": "Florida Panthers",
+    "away_team": "Detroit Red Wings",
+    "time": "2026-12-12T19:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/1599hnj3-2237",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "utah-mammoth-v-chicago-blackhawks-401892917",
+    "competition": "Utah Mammoth @ Chicago Blackhawks",
+    "home_team": "Utah Mammoth",
+    "away_team": "Chicago Blackhawks",
+    "time": "2026-12-12T19:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/3rvm15vy-5117",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "orlando-magic-v-philadelphia-76ers-401910092",
+    "competition": "Orlando Magic @ Philadelphia 76ers",
+    "home_team": "Orlando Magic",
+    "away_team": "Philadelphia 76ers",
+    "time": "2026-12-12T19:30",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/wg37k3re-3995",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "golden-state-warriors-v-cleveland-cavaliers-401910093",
+    "competition": "Golden State Warriors @ Cleveland Cavaliers",
+    "home_team": "Golden State Warriors",
+    "away_team": "Cleveland Cavaliers",
+    "time": "2026-12-12T20:00",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/1zp86bpg-319",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "st-louis-blues-v-dallas-stars-401892918",
+    "competition": "St. Louis Blues @ Dallas Stars",
+    "home_team": "St. Louis Blues",
+    "away_team": "Dallas Stars",
+    "time": "2026-12-12T20:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/5bpmxh7r-7880",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "new-york-knicks-v-miami-heat-401910094",
+    "competition": "New York Knicks @ Miami Heat",
+    "home_team": "New York Knicks",
+    "away_team": "Miami Heat",
+    "time": "2026-12-12T20:30",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/bidig0do-3656",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "minnesota-timberwolves-v-phoenix-suns-401910095",
+    "competition": "Minnesota Timberwolves @ Phoenix Suns",
+    "home_team": "Minnesota Timberwolves",
+    "away_team": "Phoenix Suns",
+    "time": "2026-12-12T21:00",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/czt455j7-9814",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "st-louis-city-sc-v-vancouver-whitecaps-401938810",
+    "competition": "St. Louis CITY SC @ Vancouver Whitecaps",
+    "home_team": "St. Louis CITY SC",
+    "away_team": "Vancouver Whitecaps",
+    "time": "2026-12-12T21:00",
+    "genre": 1,
+    "available": true,
+    "streams": [
+      {
+        "name": "MLS Season Pass",
+        "url": "https://prodigyliquise.ddns.net/y6hw4on6-412",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "washington-capitals-v-colorado-avalanche-401892919",
+    "competition": "Washington Capitals @ Colorado Avalanche",
+    "home_team": "Washington Capitals",
+    "away_team": "Colorado Avalanche",
+    "time": "2026-12-12T21:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/h14cudzo-2813",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "denver-nuggets-v-utah-jazz-401910096",
+    "competition": "Denver Nuggets @ Utah Jazz",
+    "home_team": "Denver Nuggets",
+    "away_team": "Utah Jazz",
+    "time": "2026-12-12T21:30",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/p5r55v4j-4830",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "atlanta-hawks-v-portland-trail-blazers-401910097",
+    "competition": "Atlanta Hawks @ Portland Trail Blazers",
+    "home_team": "Atlanta Hawks",
+    "away_team": "Portland Trail Blazers",
+    "time": "2026-12-12T22:00",
+    "genre": 7,
+    "available": true,
+    "streams": [
+      {
+        "name": "NBA League Pass",
+        "url": "https://prodigyliquise.ddns.net/zcnkcs00-1143",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "vancouver-canucks-v-los-angeles-kings-401892920",
+    "competition": "Vancouver Canucks @ Los Angeles Kings",
+    "home_team": "Vancouver Canucks",
+    "away_team": "Los Angeles Kings",
+    "time": "2026-12-12T22:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/rs7kw019-6524",
+        "vip": false
+      }
+    ]
+  },
+  {
+    "match_id": "nashville-predators-v-seattle-kraken-401892921",
+    "competition": "Nashville Predators @ Seattle Kraken",
+    "home_team": "Nashville Predators",
+    "away_team": "Seattle Kraken",
+    "time": "2026-12-12T22:00",
+    "genre": 11,
+    "available": true,
+    "streams": [
+      {
+        "name": "ESPN+",
+        "url": "https://prodigyliquise.ddns.net/47g9mt0z-4151",
+        "vip": false
+      }
+    ]
+  }
+]
