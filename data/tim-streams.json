@@ -1,1 +1,524 @@
-[]
+[
+  {
+    "home_team": "Valencia",
+    "away_team": "Atlético Madrid",
+    "match_id": "valencia-vs-atlético-madrid",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Lech Poznań",
+    "away_team": "Cracovia",
+    "match_id": "lech-poznań-vs-cracovia",
+    "competition": "Live"
+  },
+  {
+    "home_team": "AFC Bournemouth",
+    "away_team": "Arsenal",
+    "match_id": "afc-bournemouth-vs-arsenal",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Everton",
+    "away_team": "Brighton and Hove Albion",
+    "match_id": "everton-vs-brighton-and-hove-albion",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Nottingham Forest",
+    "away_team": "Sunderland",
+    "match_id": "nottingham-forest-vs-sunderland",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Norwich City",
+    "away_team": "Lincoln City",
+    "match_id": "norwich-city-vs-lincoln-city",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Lille",
+    "away_team": "Lorient",
+    "match_id": "lille-vs-lorient",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Torino",
+    "away_team": "Internazionale",
+    "match_id": "torino-vs-internazionale",
+    "competition": "Live"
+  },
+  {
+    "home_team": "SC Freiburg",
+    "away_team": "Mainz",
+    "match_id": "sc-freiburg-vs-mainz",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Athletic Club",
+    "away_team": "Deportivo",
+    "match_id": "athletic-club-vs-deportivo",
+    "competition": "Live"
+  },
+  {
+    "home_team": "AS Monaco",
+    "away_team": "Stade Rennais",
+    "match_id": "as-monaco-vs-stade-rennais",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Aston Villa",
+    "away_team": "Coventry City",
+    "match_id": "aston-villa-vs-coventry-city",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Bayern Munich",
+    "away_team": "TSG Hoffenheim",
+    "match_id": "bayern-munich-vs-tsg-hoffenheim",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Wisła Kraków",
+    "away_team": "GKS Katowice",
+    "match_id": "wisła-kraków-vs-gks-katowice",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Fiorentina",
+    "away_team": "Parma",
+    "match_id": "fiorentina-vs-parma",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Getafe",
+    "away_team": "Real Sociedad",
+    "match_id": "getafe-vs-real-sociedad",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Chiefs",
+    "away_team": "Bengals",
+    "match_id": "chiefs-vs-bengals",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Falcons",
+    "away_team": "Browns",
+    "match_id": "falcons-vs-browns",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Titans",
+    "away_team": "Lions",
+    "match_id": "titans-vs-lions",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Bears",
+    "away_team": "Dolphins",
+    "match_id": "bears-vs-dolphins",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Broncos",
+    "away_team": "Jets",
+    "match_id": "broncos-vs-jets",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Colts",
+    "away_team": "Eagles",
+    "match_id": "colts-vs-eagles",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Texans",
+    "away_team": "Commanders",
+    "match_id": "texans-vs-commanders",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Saints",
+    "away_team": "Panthers",
+    "match_id": "saints-vs-panthers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Buccaneers",
+    "away_team": "Ravens",
+    "match_id": "buccaneers-vs-ravens",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Boston Bruins",
+    "away_team": "Carolina Hurricanes",
+    "match_id": "boston-bruins-vs-carolina-hurricanes",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Bayer Leverkusen",
+    "away_team": "Werder Bremen",
+    "match_id": "bayer-leverkusen-vs-werder-bremen",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Manchester United",
+    "away_team": "Crystal Palace",
+    "match_id": "manchester-united-vs-crystal-palace",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Marseille",
+    "away_team": "Lyon",
+    "match_id": "marseille-vs-lyon",
+    "competition": "Live"
+  },
+  {
+    "home_team": "AC Milan",
+    "away_team": "Napoli",
+    "match_id": "ac-milan-vs-napoli",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Boston Celtics",
+    "away_team": "Brooklyn Nets",
+    "match_id": "boston-celtics-vs-brooklyn-nets",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Osasuna",
+    "away_team": "Real Madrid",
+    "match_id": "osasuna-vs-real-madrid",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Toronto Raptors",
+    "away_team": "Oklahoma City Thunder",
+    "match_id": "toronto-raptors-vs-oklahoma-city-thunder",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Chargers",
+    "away_team": "Raiders",
+    "match_id": "chargers-vs-raiders",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Rams",
+    "away_team": "49ers",
+    "match_id": "rams-vs-49ers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Giants",
+    "away_team": "Seahawks",
+    "match_id": "giants-vs-seahawks",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Detroit Pistons",
+    "away_team": "Indiana Pacers",
+    "match_id": "detroit-pistons-vs-indiana-pacers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Houston Rockets",
+    "away_team": "Chicago Bulls",
+    "match_id": "houston-rockets-vs-chicago-bulls",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Columbus Blue Jackets",
+    "away_team": "New York Rangers",
+    "match_id": "columbus-blue-jackets-vs-new-york-rangers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "LA Clippers",
+    "away_team": "San Antonio Spurs",
+    "match_id": "la-clippers-vs-san-antonio-spurs",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Anaheim Ducks",
+    "away_team": "Toronto Maple Leafs",
+    "match_id": "anaheim-ducks-vs-toronto-maple-leafs",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Tampa Bay Lightning",
+    "away_team": "St. Louis Blues",
+    "match_id": "tampa-bay-lightning-vs-st.-louis-blues",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Bills",
+    "away_team": "Packers",
+    "match_id": "bills-vs-packers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "New Orleans Pelicans",
+    "away_team": "Sacramento Kings",
+    "match_id": "new-orleans-pelicans-vs-sacramento-kings",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Cruz Azul",
+    "away_team": "Guadalajara",
+    "match_id": "cruz-azul-vs-guadalajara",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Kennesaw State Owls",
+    "away_team": "Tulsa Golden Hurricane",
+    "match_id": "kennesaw-state-owls-vs-tulsa-golden-hurricane",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Buffalo Bulls",
+    "away_team": "North Texas Mean Green",
+    "match_id": "buffalo-bulls-vs-north-texas-mean-green",
+    "competition": "Live"
+  },
+  {
+    "home_team": "South Alabama Jaguars",
+    "away_team": "Fresno State Bulldogs",
+    "match_id": "south-alabama-jaguars-vs-fresno-state-bulldogs",
+    "competition": "Live"
+  },
+  {
+    "home_team": "UConn Huskies",
+    "away_team": "Florida Atlantic Owls",
+    "match_id": "uconn-huskies-vs-florida-atlantic-owls",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Cincinnati Bearcats",
+    "away_team": "Alabama Crimson Tide",
+    "match_id": "cincinnati-bearcats-vs-alabama-crimson-tide",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Indiana Hoosiers",
+    "away_team": "BYU Cougars",
+    "match_id": "indiana-hoosiers-vs-byu-cougars",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Iowa Hawkeyes",
+    "away_team": "Tennessee Volunteers",
+    "match_id": "iowa-hawkeyes-vs-tennessee-volunteers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Boise State Broncos",
+    "away_team": "Texas Longhorns",
+    "match_id": "boise-state-broncos-vs-texas-longhorns",
+    "competition": "Live"
+  },
+  {
+    "home_team": "South Dakota Coyotes",
+    "away_team": "South Dakota State Jackrabbits",
+    "match_id": "south-dakota-coyotes-vs-south-dakota-state-jackrabbits",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Texas Tech Red Raiders",
+    "away_team": "Miami Hurricanes",
+    "match_id": "texas-tech-red-raiders-vs-miami-hurricanes",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Stephen F. Austin Lumberjacks",
+    "away_team": "Montana State Bobcats",
+    "match_id": "stephen-f.-austin-lumberjacks-vs-montana-state-bobcats",
+    "competition": "Live"
+  },
+  {
+    "home_team": "App State Mountaineers",
+    "away_team": "Middle Tennessee Blue Raiders",
+    "match_id": "app-state-mountaineers-vs-middle-tennessee-blue-raiders",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Western Michigan Broncos",
+    "away_team": "Texas State Bobcats",
+    "match_id": "western-michigan-broncos-vs-texas-state-bobcats",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Delaware Blue Hens",
+    "away_team": "Miami (OH) RedHawks",
+    "match_id": "delaware-blue-hens-vs-miami-(oh)-redhawks",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Toledo Rockets",
+    "away_team": "Georgia Southern Eagles",
+    "match_id": "toledo-rockets-vs-georgia-southern-eagles",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Arizona State Sun Devils",
+    "away_team": "Washington Huskies",
+    "match_id": "arizona-state-sun-devils-vs-washington-huskies",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Louisiana Ragin' Cajuns",
+    "away_team": "Jacksonville State Gamecocks",
+    "match_id": "louisiana-ragin'-cajuns-vs-jacksonville-state-gamecocks",
+    "competition": "Live"
+  },
+  {
+    "home_team": "UTSA Roadrunners",
+    "away_team": "Air Force Falcons",
+    "match_id": "utsa-roadrunners-vs-air-force-falcons",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Stanford Cardinal",
+    "away_team": "Oregon State Beavers",
+    "match_id": "stanford-cardinal-vs-oregon-state-beavers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Liberty Flames",
+    "away_team": "New Mexico Lobos",
+    "match_id": "liberty-flames-vs-new-mexico-lobos",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Wyoming Cowboys",
+    "away_team": "Tulane Green Wave",
+    "match_id": "wyoming-cowboys-vs-tulane-green-wave",
+    "competition": "Live"
+  },
+  {
+    "home_team": "San Diego State Aztecs",
+    "away_team": "UNLV Rebels",
+    "match_id": "san-diego-state-aztecs-vs-unlv-rebels",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Virginia Cavaliers",
+    "away_team": "Northwestern Wildcats",
+    "match_id": "virginia-cavaliers-vs-northwestern-wildcats",
+    "competition": "Live"
+  },
+  {
+    "home_team": "James Madison Dukes",
+    "away_team": "Pittsburgh Panthers",
+    "match_id": "james-madison-dukes-vs-pittsburgh-panthers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Illinois Fighting Illini",
+    "away_team": "North Carolina Tar Heels",
+    "match_id": "illinois-fighting-illini-vs-north-carolina-tar-heels",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Marshall Thundering Herd",
+    "away_team": "Central Michigan Chippewas",
+    "match_id": "marshall-thundering-herd-vs-central-michigan-chippewas",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Minnesota Golden Gophers",
+    "away_team": "UCF Knights",
+    "match_id": "minnesota-golden-gophers-vs-ucf-knights",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Army Black Knights",
+    "away_team": "Virginia Tech Hokies",
+    "match_id": "army-black-knights-vs-virginia-tech-hokies",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Duke Blue Devils",
+    "away_team": "Arizona Wildcats",
+    "match_id": "duke-blue-devils-vs-arizona-wildcats",
+    "competition": "Live"
+  },
+  {
+    "home_team": "East Carolina Pirates",
+    "away_team": "South Carolina Gamecocks",
+    "match_id": "east-carolina-pirates-vs-south-carolina-gamecocks",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Oklahoma State Cowboys",
+    "away_team": "Clemson Tigers",
+    "match_id": "oklahoma-state-cowboys-vs-clemson-tigers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Houston Cougars",
+    "away_team": "Oregon Ducks",
+    "match_id": "houston-cougars-vs-oregon-ducks",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Louisville Cardinals",
+    "away_team": "Auburn Tigers",
+    "match_id": "louisville-cardinals-vs-auburn-tigers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Penn State Nittany Lions",
+    "away_team": "Kentucky Wildcats",
+    "match_id": "penn-state-nittany-lions-vs-kentucky-wildcats",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Florida Gators",
+    "away_team": "Nebraska Cornhuskers",
+    "match_id": "florida-gators-vs-nebraska-cornhuskers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "SMU Mustangs",
+    "away_team": "UCLA Bruins",
+    "match_id": "smu-mustangs-vs-ucla-bruins",
+    "competition": "Live"
+  },
+  {
+    "home_team": "USC Trojans",
+    "away_team": "Ole Miss Rebels",
+    "match_id": "usc-trojans-vs-ole-miss-rebels",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Baylor Bears",
+    "away_team": "Missouri Tigers",
+    "match_id": "baylor-bears-vs-missouri-tigers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Oklahoma Sooners",
+    "away_team": "Wisconsin Badgers",
+    "match_id": "oklahoma-sooners-vs-wisconsin-badgers",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Memphis Tigers",
+    "away_team": "Louisiana Tech Bulldogs",
+    "match_id": "memphis-tigers-vs-louisiana-tech-bulldogs",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Ohio Bobcats",
+    "away_team": "North Dakota State Bison",
+    "match_id": "ohio-bobcats-vs-north-dakota-state-bison",
+    "competition": "Live"
+  },
+  {
+    "home_team": "Iowa State Cyclones",
+    "away_team": "LSU Tigers",
+    "match_id": "iowa-state-cyclones-vs-lsu-tigers",
+    "competition": "Live"
+  }
+]
