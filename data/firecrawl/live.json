@@ -1,27 +1,27 @@
 {
   "success": true,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-12T21:51:48.445Z",
+  "extracted_at": "2026-12-13T13:39:02.619Z",
   "complete": true,
   "note": "Matchs en cours (heure de New York).",
   "match_count": 1,
   "data": [
     {
-      "id": 1570484,
+      "id": 1570483,
       "league_id": 140,
       "league": "La Liga Spain",
       "league_logo": "https://media.api-sports.io/football/leagues/140.png",
-      "date": "2026-12-12",
-      "home_team": "Real Betis",
-      "away_team": "Racing Santander",
-      "home_logo": "https://media.api-sports.io/football/teams/543.png",
-      "away_logo": "https://media.api-sports.io/football/teams/4665.png",
-      "home_score": 1,
+      "date": "2026-12-13",
+      "home_team": "Atletico Madrid",
+      "away_team": "Valencia",
+      "home_logo": "https://media.api-sports.io/football/teams/530.png",
+      "away_logo": "https://media.api-sports.io/football/teams/532.png",
+      "home_score": 2,
       "away_score": 1,
-      "status": "90'",
-      "time": "90'"
+      "status": "37'",
+      "time": "37'"
     }
   ]
 }
