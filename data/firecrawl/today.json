@@ -3,7 +3,7 @@
   "date": "2026-12-13",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-13T13:39:02.619Z",
+  "extracted_at": "2026-12-13T18:46:38.985Z",
   "complete": true,
   "note": "Matchs du jour (heure de New York).",
   "match_count": 19,
@@ -34,9 +34,9 @@
       "home_logo": "https://media.api-sports.io/football/teams/530.png",
       "away_logo": "https://media.api-sports.io/football/teams/532.png",
       "home_score": 2,
-      "away_score": 1,
-      "status": "37'",
-      "time": "37'"
+      "away_score": 2,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1550230,
@@ -48,10 +48,10 @@
       "away_team": "Torino",
       "home_logo": "https://media.api-sports.io/football/teams/505.png",
       "away_logo": "https://media.api-sports.io/football/teams/503.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:00"
+      "home_score": 3,
+      "away_score": 3,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1552850,
@@ -63,10 +63,10 @@
       "away_team": "Lille",
       "home_logo": "https://media.api-sports.io/football/teams/97.png",
       "away_logo": "https://media.api-sports.io/football/teams/79.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:00"
+      "home_score": 2,
+      "away_score": 0,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1557507,
@@ -78,10 +78,10 @@
       "away_team": "Bournemouth",
       "home_logo": "https://media.api-sports.io/football/teams/42.png",
       "away_logo": "https://media.api-sports.io/football/teams/35.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:00"
+      "home_score": 4,
+      "away_score": 1,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1557508,
@@ -93,10 +93,10 @@
       "away_team": "Everton",
       "home_logo": "https://media.api-sports.io/football/teams/51.png",
       "away_logo": "https://media.api-sports.io/football/teams/45.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:00"
+      "home_score": 2,
+      "away_score": 1,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1557516,
@@ -108,10 +108,10 @@
       "away_team": "Nottingham Forest",
       "home_logo": "https://media.api-sports.io/football/teams/746.png",
       "away_logo": "https://media.api-sports.io/football/teams/65.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:00"
+      "home_score": 2,
+      "away_score": 2,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1575252,
@@ -123,10 +123,10 @@
       "away_team": "SC Freiburg",
       "home_logo": "https://media.api-sports.io/football/teams/164.png",
       "away_logo": "https://media.api-sports.io/football/teams/160.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "09:30"
+      "home_score": 1,
+      "away_score": 4,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1570485,
@@ -138,10 +138,10 @@
       "away_team": "Athletic Club",
       "home_logo": "https://media.api-sports.io/football/teams/544.png",
       "away_logo": "https://media.api-sports.io/football/teams/531.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "10:15"
+      "home_score": 1,
+      "away_score": 1,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1552853,
@@ -153,10 +153,10 @@
       "away_team": "Monaco",
       "home_logo": "https://media.api-sports.io/football/teams/94.png",
       "away_logo": "https://media.api-sports.io/football/teams/91.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "11:15"
+      "home_score": 4,
+      "away_score": 2,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1557509,
@@ -168,10 +168,10 @@
       "away_team": "Aston Villa",
       "home_logo": "https://media.api-sports.io/football/teams/1346.png",
       "away_logo": "https://media.api-sports.io/football/teams/66.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "11:30"
+      "home_score": 0,
+      "away_score": 6,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1575248,
@@ -183,10 +183,10 @@
       "away_team": "Bayern München",
       "home_logo": "https://media.api-sports.io/football/teams/167.png",
       "away_logo": "https://media.api-sports.io/football/teams/157.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "11:30"
+      "home_score": 3,
+      "away_score": 1,
+      "status": "FT",
+      "time": "FT"
     },
     {
       "id": 1550235,
@@ -198,10 +198,10 @@
       "away_team": "Fiorentina",
       "home_logo": "https://media.api-sports.io/football/teams/523.png",
       "away_logo": "https://media.api-sports.io/football/teams/502.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "12:00"
+      "home_score": 1,
+      "away_score": 0,
+      "status": "90'",
+      "time": "90'"
     },
     {
       "id": 1570491,
@@ -213,10 +213,10 @@
       "away_team": "Getafe",
       "home_logo": "https://media.api-sports.io/football/teams/548.png",
       "away_logo": "https://media.api-sports.io/football/teams/546.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "12:30"
+      "home_score": 1,
+      "away_score": 0,
+      "status": "52'",
+      "time": "52'"
     },
     {
       "id": 1575255,
@@ -228,10 +228,10 @@
       "away_team": "Bayer Leverkusen",
       "home_logo": "https://media.api-sports.io/football/teams/162.png",
       "away_logo": "https://media.api-sports.io/football/teams/168.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "13:30"
+      "home_score": 0,
+      "away_score": 0,
+      "status": "15'",
+      "time": "15'"
     },
     {
       "id": 1557510,
