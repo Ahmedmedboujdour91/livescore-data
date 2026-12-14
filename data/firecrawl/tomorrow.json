@@ -1,72 +1,11 @@
 {
   "success": true,
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-13T18:46:38.985Z",
+  "extracted_at": "2026-12-14T18:35:24.251Z",
   "complete": true,
   "note": "Matchs de demain (heure de New York).",
-  "match_count": 4,
-  "data": [
-    {
-      "id": 1550227,
-      "league_id": 135,
-      "league": "Serie A Italy",
-      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
-      "date": "2026-12-14",
-      "home_team": "Atalanta",
-      "away_team": "Genoa",
-      "home_logo": "https://media.api-sports.io/football/teams/499.png",
-      "away_logo": "https://media.api-sports.io/football/teams/495.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "12:30"
-    },
-    {
-      "id": 1550231,
-      "league_id": 135,
-      "league": "Serie A Italy",
-      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
-      "date": "2026-12-14",
-      "home_team": "Juventus",
-      "away_team": "Monza",
-      "home_logo": "https://media.api-sports.io/football/teams/496.png",
-      "away_logo": "https://media.api-sports.io/football/teams/1579.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "14:45"
-    },
-    {
-      "id": 1557512,
-      "league_id": 39,
-      "league": "Premier League England",
-      "league_logo": "https://media.api-sports.io/football/leagues/39.png",
-      "date": "2026-12-14",
-      "home_team": "Hull City",
-      "away_team": "Tottenham",
-      "home_logo": "https://media.api-sports.io/football/teams/64.png",
-      "away_logo": "https://media.api-sports.io/football/teams/47.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "15:00"
-    },
-    {
-      "id": 1570487,
-      "league_id": 140,
-      "league": "La Liga Spain",
-      "league_logo": "https://media.api-sports.io/football/leagues/140.png",
-      "date": "2026-12-14",
-      "home_team": "Espanyol",
-      "away_team": "Celta Vigo",
-      "home_logo": "https://media.api-sports.io/football/teams/540.png",
-      "away_logo": "https://media.api-sports.io/football/teams/538.png",
-      "home_score": null,
-      "away_score": null,
-      "status": "NS",
-      "time": "15:00"
-    }
-  ]
+  "match_count": 0,
+  "data": []
 }
