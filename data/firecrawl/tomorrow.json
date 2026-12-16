@@ -1,9 +1,9 @@
 {
   "success": true,
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-14T20:58:52.395Z",
+  "extracted_at": "2026-12-16T18:51:04.102Z",
   "complete": true,
   "note": "Matchs de demain (heure de New York).",
   "match_count": 0,
