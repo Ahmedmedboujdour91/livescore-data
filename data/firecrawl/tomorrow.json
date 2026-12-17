@@ -3,9 +3,55 @@
   "date": "2026-12-18",
   "timezone": "America/New_York",
   "source": "api-football.com",
-  "extracted_at": "2026-12-17T17:32:48.645Z",
+  "extracted_at": "2026-12-17T18:26:38.686Z",
   "complete": true,
   "note": "Matchs de demain (heure de New York).",
-  "match_count": 0,
-  "data": []
+  "match_count": 3,
+  "data": [
+    {
+      "id": 1550241,
+      "league_id": 135,
+      "league": "Serie A Italy",
+      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
+      "date": "2026-12-18",
+      "home_team": "Frosinone",
+      "away_team": "Lazio",
+      "home_logo": "https://media.api-sports.io/football/teams/512.png",
+      "away_logo": "https://media.api-sports.io/football/teams/487.png",
+      "home_score": null,
+      "away_score": null,
+      "status": "NS",
+      "time": "17:30"
+    },
+    {
+      "id": 1575257,
+      "league_id": 78,
+      "league": "Bundesliga Germany",
+      "league_logo": "https://media.api-sports.io/football/leagues/78.png",
+      "date": "2026-12-18",
+      "home_team": "Bayern München",
+      "away_team": "Werder Bremen",
+      "home_logo": "https://media.api-sports.io/football/teams/157.png",
+      "away_logo": "https://media.api-sports.io/football/teams/162.png",
+      "home_score": null,
+      "away_score": null,
+      "status": "NS",
+      "time": "19:30"
+    },
+    {
+      "id": 1550243,
+      "league_id": 135,
+      "league": "Serie A Italy",
+      "league_logo": "https://media.api-sports.io/football/leagues/135.png",
+      "date": "2026-12-18",
+      "home_team": "Lecce",
+      "away_team": "Inter",
+      "home_logo": "https://media.api-sports.io/football/teams/867.png",
+      "away_logo": "https://media.api-sports.io/football/teams/505.png",
+      "home_score": null,
+      "away_score": null,
+      "status": "NS",
+      "time": "19:45"
+    }
+  ]
 }
