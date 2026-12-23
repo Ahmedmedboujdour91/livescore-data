@@ -1,6 +1,6 @@
 [
   {
-    "MatchStatus": "upcoming",
+    "MatchStatus": "live",
     "MatchDate": "12/26/2026",
     "MatchTime": "12:30:00 PM",
     "FirstTeamName": "Aston Villa",
@@ -148,7 +148,7 @@
     "Odds": "Match Odds"
   },
   {
-    "MatchStatus": "upcoming",
+    "MatchStatus": "live",
     "MatchDate": "12/26/2026",
     "MatchTime": "3:00:00 PM",
     "FirstTeamName": "Fulham",
