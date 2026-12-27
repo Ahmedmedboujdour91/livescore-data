@@ -16,11 +16,9 @@
         "UseCDNDecoder": false,
         "NewappHeaders": [
           "origin",
-          "referer"
         ],
         "NewappHeadersValues": [
           "https://streamer.st",
-          "https://ppv.st/"
         ]
       },
       {
