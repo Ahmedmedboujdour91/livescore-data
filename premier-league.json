@@ -242,7 +242,7 @@
     "League": "EPL",
     "StreamData": [
       {
-        "StreamLink": "https://ondemand.st/embed/?id=mm-own-14945ba1d7",
+        "StreamLink": "https://gere5tgtrhhrtygtdf.pages.dev/main/secure/2aa9990ec9280615d1af13325dcc428e9cafa75e4df736dc009084f99b6a0530/1798404732/skysportspremierleague-uk.m3u8",
         "StreamName": "Server 1",
         "UseTimStreamerDecoder": false,
         "UseCDNDecoder": false,
@@ -251,8 +251,8 @@
           "referer"
         ],
         "NewappHeadersValues": [
-          "https://90minutes.pro",
-          "https://90minutes.pro/"
+          "https://tim-streams.com",
+          "https://tim-streams.com/"
         ]
       },
       {
