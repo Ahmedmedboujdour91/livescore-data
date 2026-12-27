@@ -443,10 +443,10 @@
     "MatchStatus": "upcoming",
     "MatchDate": "12/28/2026",
     "MatchTime": "8:15:00 PM",
-    "FirstTeamName": "Everton",
-    "FirstTeamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "SecondTeamName": "Manchester City",
-    "SecondTeamLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "FirstTeamName": "",
+    "FirstTeamLogo": "",
+    "SecondTeamName": "",
+    "SecondTeamLogo": "",
     "League": "EPL",
     "StreamData": [
       {
@@ -484,6 +484,5 @@
     "Tickets": "",
     "LocationWeather": "",
     "Odds": "Match Odds"
-  },
   }
-]
+  ]
