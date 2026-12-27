@@ -10,8 +10,8 @@
     "League": "EPL",
     "StreamData": [
       {
-        "StreamLink": "https://euc13.playlist.ttvnw.net/v1/playlist/CtcHkSOcckK0g2CT0fj3CIBR2CH6sYFrPjPuOhL4GDAitg6QZ5WCjctWtlrDJBSmV0rS1CBMlG0Jvn2rAEaNtdvRbE0Ka03waiHfKfPi1rbIbCEsyt8nfMJaBDEoLfwxY5hl7HqLwhIFYMik47LI-4SwcR1FjTkZOdEQd7i58EKl1TEpM-T_FZF09Q5JUSsCZvrODVNTqdIuBTm0R-QDYsQsYmWjdXkYO3r8r0a4Inl9I31iP34IE4NoxzpPcPJZw-1wxkFFx3n3z-nMpA3EZfSml8OXctit82TLuyXqAWJxpkMYfKWb-mt1_-tV-RZH7rC7Y2e0stPQStOxBD1h3E_rDfeyiFLdI4H0JsKlkU_dx85ImZf1i6uYeC4oTjHPZN9MJUfzyyGSAiVCbjvGNs0SI2mXI9mQCtkI3ykF2CvI5p-gQ-FkU6DZGZzI97urziBjwfF-JpTrHhaq8HJaRWZGfxh6aEaIiRFk_lJ0gmgZSLOgFsG3z_mbWviDDT9PTCdNXIDfkhNhLe8rDhnv267hQ0N-mO_PpDP6MGw6uFaWH9jouCHtHWwNC__fRh0pS3lhPjHg7LK6AOfP3pcKyFOgwd3Z8FusgwHvDYNnseJGVXKBRgVMSJG40JB_mYD94fJCGyoc97M0IYaeyl84svt34xD97ImaZjBrzDolDaxk9mOqm-SqIXc0RGbbSy8xWUMbasd9W5cfKjlhsYHbaCZwiRGokXT6BGJX1829D-iQ1RViK9lD4RAAx6J5irwvVXFUTzrdDBrgWlnp89E-L_1iWs1ibbc58V2UZP-hsh67LW8xGNXfxuBajmDUNBo9s9nWrZdDUR-kqHPcI33P5V8CjaRGfJM_uRSwkvfqj1dXGWjVsdJuOr_rJfdNvHw79TFD1mR74XN4yQOJ_n5aNqhfTDgmTZBNMhDO40VNcld_CMs_5cUiL8MpW-Runc7rMcUYhE5TJw_u2KlqwzMvYiGws0AXE76kopZIbWQoxBdK5c_BtljaFmsfEqO8ZJYfQhIALB1i5__D_WHb7Fo1C2tmtPl43lF1WjvhuTIGaGP_RuIjhnB5IsxQ3JZ-WdidUnCcGbTdHUF6ZirK-SvahtkATfVUIRD-uJW83WgiPKanDNzwGj5BUTtcRHO5sJY_lsHyojih6Y7JeHYEK_zQFa0P5wld-tYxhp9zkG1313HEbUQMk1iVTCXNNJJK_UNq6AJ2kYrWzC9j3D--FX2bS_IJqNNxIysRMVa4EEmyA4yWtAGuPC5GZmybB4fA9Q63e7sRS4wCf7Lkt_cZV6rbH0_dMhxi0hCwf88aDEyWyw6gExhyLC18IiABKglldS13ZXN0LTIw8xA.m3u8",
-        "StreamName": "1080p",
+        "StreamLink": "https://p19-oec-eu-common-no.indianservers.st/secure/tIUqNREYUhmQXczLRvTcVwdbKHNDgoea/1798369200/1798396200/skypluk/tracks-v1a1/mono.ts.m3u8",
+        "StreamName": "Server PPV 1080p",
         "UseTimStreamerDecoder": false,
         "UseCDNDecoder": false,
         "NewappHeaders": [
@@ -19,8 +19,8 @@
           "referer"
         ],
         "NewappHeadersValues": [
-          "https://www.twitch.tv",
-          "https://www.twitch.tv/"
+          "https://streamer.st",
+          "https://ppv.st/"
         ]
       },
       {
