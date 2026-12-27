@@ -15,11 +15,13 @@
           "UseTimStreamerDecoder": false,
           "UseCDNDecoder": false,
           "NewappHeaders": [
-            "origin"
-          ],
-          "NewappHeadersValues": [
-            "https://streamer.st"
-          ]
+          "origin",
+          "referer"
+        ],
+        "NewappHeadersValues": [
+          "https://streamer.st",
+          "https://ppv.st/"
+        ]
         },
       {
         "StreamLink": "https://ondemand.st/embed/?id=pl%2F2026-12-27%2Fcov-che_540p",
