@@ -10,17 +10,17 @@
     "League": "EPL",
     "StreamData": [
       {
-        "StreamLink": "https://p19-oec-eu-common-no.indianservers.st/secure/tIUqNREYUhmQXczLRvTcVwdbKHNDgoea/1798369200/1798396200/skypluk/tracks-v1a1/mono.ts.m3u8",
-        "StreamName": "Server PPV 1080p",
-        "UseTimStreamerDecoder": false,
-        "UseCDNDecoder": false,
-        "NewappHeaders": [
-          "origin",
-        ],
-        "NewappHeadersValues": [
-          "https://streamer.st",
-        ]
-      },
+          "StreamLink": "https://p19-oec-eu-common-no.indianservers.st/secure/tIUqNREYUhmQXczLRvTcVwdbKHNDgoea/1798369200/1798396200/skypluk/tracks-v1a1/mono.ts.m3u8",
+          "StreamName": "Server PPV 1080p",
+          "UseTimStreamerDecoder": false,
+          "UseCDNDecoder": false,
+          "NewappHeaders": [
+            "origin"
+          ],
+          "NewappHeadersValues": [
+            "https://streamer.st"
+          ]
+        },
       {
         "StreamLink": "https://ondemand.st/embed/?id=pl%2F2026-12-27%2Fcov-che_540p",
         "StreamName": "Server 1 SD",
