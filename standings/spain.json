@@ -1,0 +1,128 @@
+{
+  "country": "Spain",
+  "competition": "La Liga",
+  "season": "2026-2027",
+  "lastUpdated": "2026-12-29",
+  "standings": [
+    {
+      "position": 1,
+      "teamName": "FC Barcelone",
+      "played": 18,
+      "points": 51
+    },
+    {
+      "position": 2,
+      "teamName": "Real Madrid",
+      "played": 18,
+      "points": 43
+    },
+    {
+      "position": 3,
+      "teamName": "Atlético Madrid",
+      "played": 18,
+      "points": 38
+    },
+    {
+      "position": 4,
+      "teamName": "Real Betis",
+      "played": 17,
+      "points": 31
+    },
+    {
+      "position": 5,
+      "teamName": "Séville",
+      "played": 17,
+      "points": 29
+    },
+    {
+      "position": 6,
+      "teamName": "Athletic Bilbao",
+      "played": 17,
+      "points": 27
+    },
+    {
+      "position": 7,
+      "teamName": "Villarreal",
+      "played": 17,
+      "points": 27
+    },
+    {
+      "position": 8,
+      "teamName": "Real Sociedad",
+      "played": 18,
+      "points": 25
+    },
+    {
+      "position": 9,
+      "teamName": "Alavés",
+      "played": 17,
+      "points": 24
+    },
+    {
+      "position": 10,
+      "teamName": "Espanyol",
+      "played": 17,
+      "points": 21
+    },
+    {
+      "position": 11,
+      "teamName": "Rayo Vallecano",
+      "played": 17,
+      "points": 21
+    },
+    {
+      "position": 12,
+      "teamName": "Racing Santander",
+      "played": 17,
+      "points": 21
+    },
+    {
+      "position": 13,
+      "teamName": "Deportivo La Corogne",
+      "played": 17,
+      "points": 19
+    },
+    {
+      "position": 14,
+      "teamName": "Osasuna",
+      "played": 17,
+      "points": 19
+    },
+    {
+      "position": 15,
+      "teamName": "Valence",
+      "played": 17,
+      "points": 17
+    },
+    {
+      "position": 16,
+      "teamName": "Getafe",
+      "played": 17,
+      "points": 16
+    },
+    {
+      "position": 17,
+      "teamName": "Celta Vigo",
+      "played": 17,
+      "points": 14
+    },
+    {
+      "position": 18,
+      "teamName": "Levante",
+      "played": 17,
+      "points": 13
+    },
+    {
+      "position": 19,
+      "teamName": "Elche",
+      "played": 17,
+      "points": 12
+    },
+    {
+      "position": 20,
+      "teamName": "Málaga",
+      "played": 17,
+      "points": 5
+    }
+  ]
+}
