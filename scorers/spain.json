@@ -1,1 +1,44 @@
-
+{
+  "country": "Spain",
+  "competition": "La Liga",
+  "season": "2026-2027",
+  "lastUpdated": "2026-12-30",
+  "topScorers": [
+    {
+      "position": 1,
+      "playerName": "Raphinha",
+      "teamName": "FC Barcelone",
+      "goals": 24
+    },
+    {
+      "position": 2,
+      "playerName": "Kylian Mbappe",
+      "teamName": "Real Madrid",
+      "goals": 17
+    },
+    {
+      "position": 3,
+      "playerName": "Yassir Zabiri",
+      "teamName": "Racing Santander",
+      "goals": 13
+    },
+    {
+      "position": 4,
+      "playerName": "Lamine Yamal",
+      "teamName": "FC Barcelone",
+      "goals": 12
+    },
+    {
+      "position": 5,
+      "playerName": "Fermin Lopez",
+      "teamName": "FC Barcelone",
+      "goals": 10
+    },
+    {
+      "position": 6,
+      "playerName": "Ante Budimir",
+      "teamName": "Osasuna",
+      "goals": 10
+    }
+  ]
+}
